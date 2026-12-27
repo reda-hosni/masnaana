@@ -10,14 +10,13 @@
 
 نزّل المستودع، وبعدين افتح ملف `index.html` بدوسة مزدوجة. هيفتح في المتصفح زي ما هو.
 
-## تنشر الموقع على GitHub Pages (لما توافق)
+## الموقع منشور
 
-1. من صفحة المستودع: **Settings** (فوق على اليمين).
-2. في القائمة الشمال: **Pages**.
-3. تحت **Build and deployment** اختار **Source: Deploy from a branch**، وبعدين **Branch: main** و **/ (root)**، واضغط **Save**.
-4. استنى دقيقة، وحدّث الصفحة. هتلاقي اللينك: `https://reda-hosni.github.io/masnaana/`
+الموقع شغال على: **https://reda-hosni.github.io/masnaana/**
 
-**ملاحظة:** المستودع دلوقتي **Private** (محدش يشوفه). GitHub Pages المجاني بيشتغل مع المستودعات العامة بس، فقبل ما تنشر لازم تغيّر الخصوصية من **Settings → General → Danger Zone → Change visibility → Public**. ولو مش عايز الموقع يظهر خالص، سيب المستودع زي ما هو.
+- أي تعديل تعمله في `index.html` هنا، GitHub Pages بينشره لوحده بعد دقيقة تقريبًا.
+- لو عايز توقف الموقع: Settings → Pages → **Unpublish site**.
+- لو عايز المستودع يرجع خاص تاني: Settings → General → Danger Zone → Change visibility → Private (الموقع هيقف معاها).
 
 ## التواصل
 
